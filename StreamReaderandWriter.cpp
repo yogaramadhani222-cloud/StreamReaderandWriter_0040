@@ -24,6 +24,16 @@ int main() {
         if(baris == "q") break;
         //menulis dan memasukan nilai dari variabel baris
         outfile << baris << endl;
+
     }
+    //menutup file setelah penulisan selesai
+    outfile.close();
+
+    //membuka file dalam mode membaca
+    ifstream infile;
+    //menunjuk ke sebuah file
+    infile.open("contohfile.txt");
+
+    cout << endl << ">= membuka dan membaca file" << endl;
     return 0;
 }
