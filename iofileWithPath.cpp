@@ -31,5 +31,7 @@ int main()
         outfile << baris << endl;
 
     }
-   return 0;
+    //menutup file apabila telah selesai di tulis
+    outfile.close();
+    return 0;
 }
