@@ -7,5 +7,8 @@ int main() {
 
     //deklarasi variabel baris untuk menyimpan data string
     string baris;
-return 0;
+
+    //membuka file dalam mode menulis
+    ofstream outfile;
+    return 0;
 }
