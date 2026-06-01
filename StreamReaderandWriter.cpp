@@ -4,6 +4,8 @@
 using namespace std;
 
 int main() {
-    
-    return 0;
-    }
+
+    //deklarasi variabel baris untuk menyimpan data string
+    string baris;
+return 0;
+}
