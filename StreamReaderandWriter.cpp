@@ -14,5 +14,11 @@ int main() {
     outfile.open("contohfile.txt");
 
     cout << ">= menulis file, \'q\' untuk keluar" << endl;
-return 0;
-}
+
+    //unlimited loop untuk menulis file
+    while (true) {
+
+        //mendapat setiap karakter dalam satu baris
+        getline(cin, baris);
+    return 0;
+    }
