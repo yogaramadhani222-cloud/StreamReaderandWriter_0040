@@ -20,5 +20,10 @@ int main() {
 
         //mendapat setiap karakter dalam satu baris
         getline(cin, baris);
-    return 0;
+        //kondisi false jika baris hanya berisi karakter q
+        if(baris == "q") break;
+        //menulis dan memasukan nilai dari variabel baris
+        outfile << baris << endl;
     }
+    return 0;
+}
